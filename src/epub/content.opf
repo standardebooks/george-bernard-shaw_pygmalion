@@ -31,21 +31,21 @@
 		<dc:title id="title">Pygmalion</dc:title>
 		<meta property="file-as" refines="#title">Pygmalion</meta>
 		<dc:subject id="subject-1">Comedies</dc:subject>
-		<dc:subject id="subject-2">Speech and social status--Drama</dc:subject>
-		<dc:subject id="subject-3">London (England)--Drama</dc:subject>
-		<dc:subject id="subject-4">Linguistics teachers--Drama</dc:subject>
-		<dc:subject id="subject-5">Social classes--Drama</dc:subject>
-		<dc:subject id="subject-6">Flower vending--Drama</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh99005572</meta>
+		<dc:subject id="subject-2">Speech and social status--Drama</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2010114445</meta>
+		<dc:subject id="subject-3">London (England)--Drama</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008116057</meta>
+		<dc:subject id="subject-4">Linguistics teachers--Drama</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">Unknown</meta>
+		<dc:subject id="subject-5">Social classes--Drama</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008111803</meta>
+		<dc:subject id="subject-6">Flower vending--Drama</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">Unknown</meta>
 		<meta property="schema:genre">Drama</meta>
